@@ -57,9 +57,9 @@ The app will be available at:
 | Method | Path            | Description                   |
 |--------|-----------------|-------------------------------|
 | GET    | `api/movies`       | Fetch all movies              |
-| GET    | `api/movies/title` | Fetch all movies by title     |
-| GET    | `api/movies/genres`| Fetch a movie by genres       |
-| GET    | `api/movies/keywords`| Fetch a movie by keywords   |
+| GET    | `api/movies/title` | Fetch movies by title     |
+| GET    | `api/movies/genres`| Fetch moviesby genres       |
+| GET    | `api/movies/keywords`| Fetch movies by keywords   |
 | POST   | `api/movies`       | Add a new movie               |
 | PUT    | `api/movies/{id}`  | Update an existing movie      |
 | DELETE | `api/movies/{id}`  | Delete a movie                |
